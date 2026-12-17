@@ -1,3 +1,9 @@
+> **Archived:** This repository is archived and no longer maintained. The individual products were separated into their own repositories for convenience and an easier interface:
+>
+> - [Lamoka1 DEV Brain](https://github.com/flamingoandcactus/Lamoka1-DEV-Brain)
+> - [Lamoka1 inverter](https://github.com/flamingoandcactus/Lamoka1-half)
+> - [Flamingo & Cactus website](https://flamingoandcactus.com/)
+
 <div align="center">
 
 <img src="Images/lamoka1-2-routing-top-fresh.png" alt="Lamoka1/2 main PCB" width="820">
